@@ -2,6 +2,9 @@
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
+
+<img width="2870" height="1952" alt="image" src="https://github.com/user-attachments/assets/1e73eb88-c997-448a-afdc-e3b4df4eb708" />
+
 ## Available Scripts
 
 In the project directory, you can run:
